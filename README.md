@@ -1,7 +1,7 @@
 # Ahmadreza Ghasemi Charmahini | احمدرضا قاسمی چرمهینی
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/[YOUR-USERNAME]/[YOUR-USERNAME]/main/assets/hero.png" width="220" style="border-radius: 50%; border: 3px solid #60A5FA;" alt="Ahmadreza Ghasemi Charmahini — احمدرضا قاسمی چرمهینی">
+  <img src="assets/hero.png" width="220" alt="Ahmadreza Ghasemi Charmahini — احمدرضا قاسمی چرمهینی">
 </p>
 
 <a href="https://[YOUR-USERNAME].github.io">
@@ -33,7 +33,8 @@
 
 <img src="assets/title-commits.svg" width="100%" alt="06 Commit Log — A record of continuous development.">
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[YOUR-USERNAME]&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=050811&title_color=93C5FD&text_color=CBD5E1&icon_color=60A5FA&custom_title=GitHub%20at%20a%20glance" width="420" alt="GitHub contribution statistics">
+  <img src="https://img.shields.io/badge/Commit_Log-Active_Research_%26_Experiments-1D4ED8?style=for-the-badge&labelColor=050811&logoColor=93C5FD&logo=github" alt="Commit Log status">
+  <a href="https://github.com/[YOUR-USERNAME]?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View_All-1D4ED8?style=for-the-badge&labelColor=050811&logoColor=93C5FD&logo=git" alt="Repositories"></a>
 </p>
 
 <img src="assets/title-certifications.svg" width="100%" alt="07 Certifications — Coming Soon.">
