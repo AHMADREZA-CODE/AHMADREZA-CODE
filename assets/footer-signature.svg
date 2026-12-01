@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="100%" height="auto">
+  <rect width="1200" height="150" rx="18" fill="#090D16" stroke="#3B82F6" stroke-opacity="0.4" />
+  <line x1="80" y1="28" x2="1120" y2="28" stroke="#3B82F6" stroke-opacity="0.25" stroke-dasharray="3 5" />
+  <text x="600" y="62" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="23" font-weight="700">Ahmadreza Ghasemi Charmahini</text>
+  <text x="600" y="90" text-anchor="middle" fill="#60A5FA" font-family="monospace, sans-serif" font-size="13">AI Research · Machine Learning · Deep Learning · Exploring Intelligence. Engineering the Future.</text>
+  <text x="600" y="118" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="12.5">© 2026 Ahmadreza Ghasemi Charmahini. All Rights Reserved.</text>
+</svg>
