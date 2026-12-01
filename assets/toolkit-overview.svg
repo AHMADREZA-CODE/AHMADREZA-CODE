@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="100%" height="auto">
+  <rect width="1200" height="410" rx="18" fill="#090D16" stroke="#3B82F6" stroke-opacity="0.4" />
+
+  <rect x="32" y="28" width="364" height="170" rx="12" fill="#0A192F" stroke="#3B82F6" stroke-opacity="0.4" />
+  <text x="52" y="56" fill="#93C5FD" font-family="monospace, sans-serif" font-size="12.5" font-weight="700">AI, ML &amp; DEEP LEARNING</text>
+  <text x="52" y="84" fill="#F8FAFC" font-family="sans-serif" font-size="14">Supervised, Unsupervised &amp; Reinforcement Learning</text>
+  <text x="52" y="110" fill="#F8FAFC" font-family="sans-serif" font-size="14">ANN, CNN, RNN, LSTM &amp; GRU, Transformers</text>
+  <text x="52" y="136" fill="#F8FAFC" font-family="sans-serif" font-size="14">Model Training, Optimization &amp; Evaluation</text>
+  <text x="52" y="162" fill="#60A5FA" font-family="sans-serif" font-size="13.5">Feature Engineering &amp; Predictive Modeling</text>
+
+  <rect x="418" y="28" width="364" height="170" rx="12" fill="#0A192F" stroke="#3B82F6" stroke-opacity="0.4" />
+  <text x="438" y="56" fill="#93C5FD" font-family="monospace, sans-serif" font-size="12.5" font-weight="700">GENAI, LLMS &amp; NLP</text>
+  <text x="438" y="84" fill="#F8FAFC" font-family="sans-serif" font-size="14">LLMs, Generative AI, Prompt Engineering, RAG</text>
+  <text x="438" y="110" fill="#F8FAFC" font-family="sans-serif" font-size="14">AI Agents, Embeddings, Fine-Tuning, LoRA</text>
+  <text x="438" y="136" fill="#F8FAFC" font-family="sans-serif" font-size="14">LangChain, LlamaIndex &amp; Semantic Search</text>
+  <text x="438" y="162" fill="#60A5FA" font-family="sans-serif" font-size="13.5">NLP, Tokenization, Text Classification &amp; LMs</text>
+
+  <rect x="804" y="28" width="364" height="170" rx="12" fill="#0A192F" stroke="#3B82F6" stroke-opacity="0.4" />
+  <text x="824" y="56" fill="#93C5FD" font-family="monospace, sans-serif" font-size="12.5" font-weight="700">VISION &amp; DATA SCIENCE</text>
+  <text x="824" y="84" fill="#F8FAFC" font-family="sans-serif" font-size="14">Computer Vision, OpenCV, YOLO &amp; Segmentation</text>
+  <text x="824" y="110" fill="#F8FAFC" font-family="sans-serif" font-size="14">Object Detection, Feature Extraction &amp; Vision</text>
+  <text x="824" y="136" fill="#F8FAFC" font-family="sans-serif" font-size="14">NumPy, Pandas, Matplotlib &amp; Data Analysis</text>
+  <text x="824" y="162" fill="#60A5FA" font-family="sans-serif" font-size="13.5">Statistical Analysis &amp; Data Visualization</text>
+
+  <rect x="32" y="216" width="554" height="164" rx="12" fill="#0A192F" stroke="#3B82F6" stroke-opacity="0.4" />
+  <text x="52" y="244" fill="#93C5FD" font-family="monospace, sans-serif" font-size="12.5" font-weight="700">PROGRAMMING, BACKEND &amp; DATABASES</text>
+  <text x="52" y="272" fill="#F8FAFC" font-family="sans-serif" font-size="14">Python, OOP, Data Structures, Algorithms &amp; Problem Solving</text>
+  <text x="52" y="298" fill="#F8FAFC" font-family="sans-serif" font-size="14">RESTful APIs, FastAPI, Django, Flask &amp; Software Architecture</text>
+  <text x="52" y="324" fill="#60A5FA" font-family="sans-serif" font-size="14">SQL, PostgreSQL, MySQL, MongoDB &amp; Database Design</text>
+
+  <rect x="614" y="216" width="554" height="164" rx="12" fill="#0A192F" stroke="#3B82F6" stroke-opacity="0.4" />
+  <text x="634" y="244" fill="#93C5FD" font-family="monospace, sans-serif" font-size="12.5" font-weight="700">INFRASTRUCTURE &amp; MATHEMATICS</text>
+  <text x="634" y="272" fill="#F8FAFC" font-family="sans-serif" font-size="14">Git, GitHub, Docker, Linux, Jupyter, VS Code, PyCharm, Conda</text>
+  <text x="634" y="298" fill="#F8FAFC" font-family="sans-serif" font-size="14">Linear Algebra, Calculus, Probability &amp; Statistics</text>
+  <text x="634" y="324" fill="#60A5FA" font-family="sans-serif" font-size="14">Discrete Math, Mathematical Optimization &amp; Numerical Methods</text>
+</svg>
